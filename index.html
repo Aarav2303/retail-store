@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ration Card Updation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<input type="checkbox" id="theme-toggle" hidden>
+<label for="theme-toggle" class="theme-switch">
+    🌙 Dark / 🌞 Light 
+</label>
+<div class="page">
+<header class="site-header">
+    <img src="images/logo.png" alt="Ration Card Logo" class="logo">
+    <h1>Ration Card Services</h1>
+</header>
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">New Application</a></li>
+        <li><a href="#">Update Details</a></li>
+        <li><a href="#">Status Check</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+<section class="container">
+    <article>
+        <h2>Update Ration Card Details</h2>
+        <form>
+            <label for="rcno">Ration Card Number</label>
+            <input type="text" id="rcno" placeholder="Enter Ration Card Number">
+
+            <label for="head">Family Head Name</label>
+            <input type="text" id="head" placeholder="Enter Name">
+
+            <label for="members">Number of Family Members</label>
+            <input type="number" id="members">
+
+            <label for="address">Address</label>
+            <textarea id="address" rows="4"></textarea>
+
+            <label for="contact">Contact Number</label>
+            <input type="tel" id="contact">
+            <button type="submit">Update Details</button>
+        </form>
+    </article>
+</section>
+<footer>
+    <p>© 2026 Ration Card Department</p>
+</footer>
+</div>
+</body>
+</html>
